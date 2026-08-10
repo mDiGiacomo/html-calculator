@@ -1,0 +1,23 @@
+.input button {
+    width: 60px;
+    height: 60px;
+    font-size: 25px;
+    text-align: center;
+}
+
+.input {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+#result {
+    width: 244px;
+    height: 60px;
+    font-size: 25px;
+    text-align: right;
+}
+
+.resultDiv {
+    padding-bottom: 5px;
+}
