@@ -1,23 +1,35 @@
-.input button {
+.grid-container {
+    display: grid;
+    grid-template-columns: 60px 60px 60px 60px;
+    grid-template-rows: 30px 20px 60px 60px 60px 60px 60px;
+    gap: 10px;
+
+    grid-template-areas:
+    "calc_text calc_text calc_text calc_text"
+    "calc_credits calc_credits calc_credits calc_credits"
+    "result result result result"
+    "seven eight nine divide"
+    "four five six multiply"
+    "one two three subtract"
+    "clear zero equals add";
+
+    justify-items: center;
+    align-items: center;
+
+    justify-content: center;
+    align-content: center;
+}
+
+.grid-container button {
     width: 60px;
     height: 60px;
     font-size: 25px;
     text-align: center;
 }
 
-.input {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-}
-
 #result {
-    width: 244px;
+    width: 260px;
     height: 60px;
     font-size: 25px;
     text-align: right;
-}
-
-.resultDiv {
-    padding-bottom: 5px;
 }

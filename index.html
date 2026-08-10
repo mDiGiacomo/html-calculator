@@ -6,42 +6,31 @@
     <title>Calculator</title>
 </head>
 <body>
-    <h1>Calculator</h1>
-    <div class="resultDiv">
-        <input type="text" id="result" readonly placeholder="0">
-    </div>
-    <div class="input">
-        <!-- row 1 -->
-        <li>
-            <button id="7">7</button>
-            <button id="8">8</button>
-            <button id="9">9</button>
-            <button id="divide">/</button>
-        </li>
-        <!-- row 2 -->
-        <li>
-            <button id="4">4</button>
-            <button id="5">5</button>
-            <button id="6">6</button>
-            <button id="multiply">*</button>
-        </li>
-        <!-- row 3 -->
-        <li>
-            <button id="1">1</button>
-            <button id="2">2</button>
-            <button id="3">3</button>
-            <button id="subtract">-</button>
-        </li>
-        <!-- row 4 -->
-        <li>
-            <button id="clear">CE</button>
-            <button id="0">0</button>
-            <button id="equals">=</button>
-            <button id="add">+</button>
-        </li>
+    <div class="grid-container">
+        <button id="1" style="grid-area: one">1</button>
+        <button id="2" style="grid-area: two">2</button>
+        <button id="3" style="grid-area: three">3</button>
+        <button id="4" style="grid-area: four">4</button>
+        <button id="5" style="grid-area: five">5</button>
+        <button id="6" style="grid-area: six">6</button>
+        <button id="7" style="grid-area: seven">7</button>
+        <button id="8" style="grid-area: eight">8</button>
+        <button id="9" style="grid-area: nine">9</button>
+        <button id="0" style="grid-area: zero">0</button>
+
+        <button id="add" style="grid-area: add">+</button>
+        <button id="subtract" style="grid-area: subtract">-</button>
+        <button id="multiply" style="grid-area: multiply">*</button>
+        <button id="divide" style="grid-area: divide">/</button>
+        <button id="equals" style="grid-area: equals">=</button>
+        <button id="clear" style="grid-area: clear">CE</button>
+
+        <input type="text" id="result" readonly placeholder="0" style="grid-area: result">
+        <h1 style="grid-area: calc_text">Calculator</h1>
+        <p style="grid-area: calc_credits" white-space: nowrap>Made by: Michael DiGiacomo</p>
     </div>
 
-    <!-- At the bottom so it can see the buttons? idk -->
+    <!-- At the bottom so index.js can see the buttons? idk -->
     <script src="index.js"></script>
 </body>
 </html>
